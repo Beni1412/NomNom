@@ -151,7 +151,3 @@ This project is currently in **Active Development** as we are expanding its capa
 
 - Database & Auth (Supabase): Acts as the Backend-as-a-Service (BaaS) to securely handle user authentication and store aspect-based review histories.
 
-## 👨‍💻 Author
-
-Yosuke Yung
-CS Student @ BINUS UNIVERSITY
